@@ -2,6 +2,8 @@
 
 **Red Team Trainee | Aspiring Junior Penetration Tester | Offensive Security & Web Application Security**
 
+🌐 **[Explore my cybersecurity portfolio →](https://hikmat-m.github.io/)** — Projects, hands-on labs, research, and professional background in one place.
+
 I'm a Computer Engineering graduate and Red Team Trainee at the **Azerbaijan Cyber Security Center**, building practical skills in penetration testing, web application security, reconnaissance, and vulnerability assessment.
 
 I learn through structured training, hands-on labs, and building tools for authorized security practice. My long-term goal is to grow into Red Team operations.
@@ -32,6 +34,7 @@ Co-author of **“Adaptive Cross-Platform Threat Correlation Layer (ACTCL): A Cy
 
 ### 🔗 Find me
 
+- **[Portfolio website](https://hikmat-m.github.io/)**
 - [LinkedIn](https://www.linkedin.com/in/hikmat-mammadli/)
 - [Hack The Box](https://profile.hackthebox.com/profile/01a09188-1f31-706c-b85a-f3b800cbbb9e)
 - [TryHackMe](https://tryhackme.com/p/hmat)
