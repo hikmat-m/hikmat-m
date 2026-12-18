@@ -10,6 +10,8 @@ I learn through structured training, hands-on labs, and building tools for autho
 
 ### 🏅 Certifications
 
+- **ISC2 Certified in Cybersecurity (CC)** — ISC2, certified since 2026; certification cycle January 2027–December 2029. Credential #3432056.
+
 - **Certified Red Team Analyst (CRTA)** — CyberWarFare Labs, issued December 2026. [Verify credential](https://labs.cyberwarfare.live/credential/achievement/6b1a5be1ba125e8c16d0f1dd).
 - **IBM SkillsBuild Cybersecurity Certificate** — IBM, issued December 18, 2026. [Verify credential](https://www.credly.com/badges/a6287ff6-f86f-46b2-b747-2b02f651efa6/public_url).
 
