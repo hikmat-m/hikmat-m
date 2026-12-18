@@ -8,9 +8,10 @@ I'm a Computer Engineering graduate and Red Team Trainee at the **Azerbaijan Cyb
 
 I learn through structured training, hands-on labs, and building tools for authorized security practice. My long-term goal is to grow into Red Team operations.
 
-### 🏅 Certification
+### 🏅 Certifications
 
 - **Certified Red Team Analyst (CRTA)** — CyberWarFare Labs, issued December 2026. [Verify credential](https://labs.cyberwarfare.live/credential/achievement/6b1a5be1ba125e8c16d0f1dd).
+- **IBM SkillsBuild Cybersecurity Certificate** — IBM, issued December 18, 2026. [Verify credential](https://www.credly.com/badges/a6287ff6-f86f-46b2-b747-2b02f651efa6/public_url).
 
 ### 🔐 Security projects
 
