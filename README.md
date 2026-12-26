@@ -59,23 +59,11 @@ SC-300 and AWS are hands-on training, not professional vendor certifications. La
 - Co-author of [Adaptive Cross-Platform Threat Correlation Layer (ACTCL)](https://doi.org/10.30546/UNECCSDT.2025.02.1014), UNEC Journal of Computer Science and Digital Technologies, Vol. 1 No. 2 (23 Dec 2025). Academic research on privacy-aware correlation of distributed online harassment; co-author reference supports contributions to Anonymous Feature Hashing, framework design and synthetic-data evaluation.
 - [Technical writing on Medium](https://medium.com/@hikmat.mammadlii) — security assessment documentation and post-compromise risks.
 
-## Education and professional background
+## Security training and education
 
+- **Red Team Trainee**, Azerbaijan Cybersecurity Center (AKM), July–December 2026 — six months of structured training under IDDA, including web application security, network security, Active Directory, Linux, Windows, OSINT, cloud security, scripting and technical reporting.
 - **MSc Information Systems in Management**, Azerbaijan State University of Economics (UNEC), 2025–present (expected 2028).
 - **BSc Computer Engineering**, Azerbaijan State Oil and Industry University, 2021–2025.
-- **Data Steward**, Veeva Systems (Nov 2025–Sep 2026) — data quality, integrity, validation and documentation.
-- **Coordinator**, Dəstəkçi Community Center (Aug–Dec 2025) — service continuity, resource allocation and operations.
-- **Project Coordinator**, Gender Hub Azerbaijan (Feb–Dec 2024) — led a four-month project with seven multiplier teams; the project reached approximately 420 beneficiaries against a target of 300.
-- **Communication Manager**, Gender Hub Azerbaijan (May 2023–Feb 2024) — digital-risk mitigation, participant privacy, WPS Digital Hub and grant coordination.
-- **BREN / WPS Digital Hub collaboration** — reference-supported work with digital safety, information validation, approval workflows and 12 partner organisations; not direct IWPR employment.
-
-### International experience and professional development
-
-- Erasmus+ Youthpass — *Let's Dream Wider! Identity, Vision, Action*, Budapest, Hungary and online (4–9 Jun 2024).
-- 2024 Aspire Leaders Program — completed all stages and 30 hours of coursework.
-- [Google Project Management Professional Certificate](https://coursera.org/verify/professional-cert/WVQNSSR7YA18) — Jun 2025 (non-cybersecurity qualification).
-- MEXOXO / eCornell — Take The Lead (Sep 2023).
-- Microsoft / Coursera — [Data for Business Analysts Using Microsoft Excel](https://coursera.org/verify/3LCJPTB2SS0X) (Jun 2025).
 
 Based in Baku, Azerbaijan. Seeking junior or internship opportunities in penetration testing and AppSec; also open to IAM, threat intelligence, SOC and information security roles, including international remote work or suitable funded relocation.
 
